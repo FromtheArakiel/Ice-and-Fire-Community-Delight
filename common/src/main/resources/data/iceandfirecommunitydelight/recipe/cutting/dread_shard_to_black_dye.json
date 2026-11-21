@@ -8,12 +8,12 @@
   "result": [
     {
       "item": {
-        "count": 3,
-        "id": "minecraft:black_dye"
+        "id": "minecraft:black_dye",
+        "count": 3
       }
     }
   ],
   "tool": {
-    "tag": "farmersdelight:tools/knives"
+    "tag": "c:tools/knives"
   }
 }

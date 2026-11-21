@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "iceandfirecommunitydelight:spicy_chips_from_shiny_scales"
+      "id": "iceandfirecommunitydelight:spicy_shiny_chips"
     },
     "title": {
       "translate": "advancements.feel_spicy.title"
@@ -20,7 +20,7 @@
       "conditions": {
         "item": {
           "items": [
-            "iceandfirecommunitydelight:spicy_chips_from_shiny_scales"
+            "iceandfirecommunitydelight:spicy_shiny_chips"
           ]
         }
       }

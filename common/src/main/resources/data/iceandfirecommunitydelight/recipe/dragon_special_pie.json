@@ -3,13 +3,13 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "iceandfirecommunitydelight:lightning_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_lightning_flesh"
     },
     {
-      "item": "iceandfirecommunitydelight:ice_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_ice_flesh"
     },
     {
-      "item": "iceandfirecommunitydelight:fire_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_fire_flesh"
     },
     {
       "tag": "c:eggs"
@@ -24,11 +24,14 @@
       "item": "iceandfirecommunitydelight:lightning_lily_extract"
     },
     {
+      "item": "iceandfirecommunitydelight:dragon_omelet_slice"
+    },
+    {
       "item": "iceandfirecommunitydelight:dragon_pie_crust"
     }
   ],
   "result": {
-    "count": 1,
-    "id": "iceandfirecommunitydelight:dragon_special_pie"
+    "id": "iceandfirecommunitydelight:dragon_special_pie",
+    "count": 1
   }
 }

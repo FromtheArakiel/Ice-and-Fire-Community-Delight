@@ -8,8 +8,8 @@
   "result": [
     {
       "item": {
-        "count": 2,
-        "id": "iceandfirecommunitydelight:sea_serpent_slice"
+        "id": "iceandfirecommunitydelight:sea_serpent_slice",
+        "count": 2
       }
     },
     {
@@ -19,6 +19,6 @@
     }
   ],
   "tool": {
-    "tag": "farmersdelight:tools/knives"
+    "tag": "c:tools/knives"
   }
 }

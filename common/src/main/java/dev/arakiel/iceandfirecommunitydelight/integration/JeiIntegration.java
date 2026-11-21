@@ -39,78 +39,26 @@ public final class JeiIntegration implements IModPlugin {
 
     @Override
     public void registerRecipes(IRecipeRegistration registration) {
-        // Ingredients, tools and decoration.
-        info(registration, "troll_intestines_jei", ItemRegistry.TROLL_INTESTINES);
-        info(registration, "knife",
+        info(registration, Component.translatable(KEY_PREFIX + "troll_intestines"),
+                ItemRegistry.TROLL_INTESTINES);
+        info(registration, Component.translatable("jei.farmersdelight.info.knife"),
                 ItemRegistry.SILVER_KNIFE,
                 ItemRegistry.HYDRA_FANG_KNIFE,
                 ItemRegistry.SEA_SERPENT_FANG_KNIFE,
-                ItemRegistry.DRAGONSTEEL_FIRE_KNIFE,
-                ItemRegistry.DRAGONSTEEL_ICE_KNIFE,
-                ItemRegistry.DRAGONSTEEL_LIGHTNING_KNIFE,
+                ItemRegistry.FIRE_DRAGONSTEEL_KNIFE,
+                ItemRegistry.ICE_DRAGONSTEEL_KNIFE,
+                ItemRegistry.LIGHTNING_DRAGONSTEEL_KNIFE,
                 ItemRegistry.DRAGONBONE_KNIFE);
-        info(registration, "phantom_knife_jei", ItemRegistry.PHANTOM_KNIFE);
-        info(registration, "decorative_blocks",
-                ItemRegistry.SHINY_SCALES_BLOCK,
-                ItemRegistry.BLACK_DRAGON_CUTTING_BOARD);
-
-        // The four pies and their slices.
-        info(registration, "pies",
-                ItemRegistry.FIERY_HOT_PIE,
-                ItemRegistry.FROST_PIE,
-                ItemRegistry.ELECTRIC_PIE,
-                ItemRegistry.DRAGON_SPECIAL_PIE);
-        info(registration, "pie_slices",
-                ItemRegistry.FIERY_HOT_PIE_SLICE,
-                ItemRegistry.FROST_PIE_SLICE,
-                ItemRegistry.ELECTRIC_PIE_SLICE,
-                ItemRegistry.DRAGON_SPECIAL_PIE_SLICE);
-
-        // Dragon themed food and drinks.
-        info(registration, "special_dragon_food",
-                ItemRegistry.DRAGON_SPECIAL_PIE,
-                ItemRegistry.DRAGON_SPECIAL_PIE_SLICE,
-                ItemRegistry.DRAGON_SPECIAL_SAUSAGE);
-        info(registration, "hearts_with_potatoes",
-                ItemRegistry.FIRE_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE,
-                ItemRegistry.ICE_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE,
-                ItemRegistry.LIGHTNING_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE);
-        info(registration, "cocktails",
-                ItemRegistry.FIERY_HOT_COCKTAIL,
-                ItemRegistry.FROST_COCKTAIL,
-                ItemRegistry.ELECTRIC_COCKTAIL,
-                ItemRegistry.SPECIAL_COCKTAIL);
-        info(registration, "lily_extracts",
-                ItemRegistry.FIRE_LILY_EXTRACT,
-                ItemRegistry.FROST_LILY_EXTRACT,
-                ItemRegistry.LIGHTNING_LILY_EXTRACT);
-        info(registration, "sausages",
-                ItemRegistry.FIRE_SAUSAGE,
-                ItemRegistry.ICE_SAUSAGE,
-                ItemRegistry.LIGHTNING_SAUSAGE);
-        info(registration, "noodles_and_snacks",
-                ItemRegistry.FIRE_DRAGON_RAMEN,
-                ItemRegistry.FIRE_DRAGON_TACO,
-                ItemRegistry.LIGHTNING_DRAGON_HOTDOG,
-                ItemRegistry.COOL_SANDWICH);
-        info(registration, "spicy_chips_jei", ItemRegistry.SPICY_CHIPS_FROM_SHINY_SCALES);
-
-        // Food whose effect comes with a catch.
-        info(registration, "hydra_meat_jei", ItemRegistry.HYDRA_MEAT);
-        info(registration, "hydra_venom_soup_jei", ItemRegistry.HYDRA_VENOM_SOUP);
-        info(registration, "center_of_weakness_food",
-                ItemRegistry.EYE_CHOWDER,
-                ItemRegistry.HONEY_GLAZED_CYCLOPS_EYE);
-        info(registration, "fried_dragon_egg_jei", ItemRegistry.FRIED_DRAGON_EGG);
     }
 
-    /** Shows one description text on every given item. */
+    /** Shows the supplied description on every given item. */
     @SafeVarargs
-    private static void info(IRecipeRegistration registration, String key, Supplier<? extends Item>... items) {
+    private static void info(IRecipeRegistration registration, Component description,
+                             Supplier<? extends Item>... items) {
         List<ItemStack> stacks = new ArrayList<>(items.length);
         for (Supplier<? extends Item> item : items) {
             stacks.add(new ItemStack(item.get()));
         }
-        registration.addIngredientInfo(stacks, VanillaTypes.ITEM_STACK, Component.translatable(KEY_PREFIX + key));
+        registration.addIngredientInfo(stacks, VanillaTypes.ITEM_STACK, description);
     }
 }

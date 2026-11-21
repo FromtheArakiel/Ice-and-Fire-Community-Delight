@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "iceandfire:dragonbone"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "iceandfirecommunitydelight:dragon_bone_flour",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knives"
+  }
+}

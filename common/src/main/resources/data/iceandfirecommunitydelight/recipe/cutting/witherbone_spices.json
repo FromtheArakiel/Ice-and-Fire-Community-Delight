@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "iceandfire:witherbone"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "iceandfirecommunitydelight:witherbone_spices",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knives"
+  }
+}

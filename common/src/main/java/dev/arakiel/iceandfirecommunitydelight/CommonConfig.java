@@ -9,14 +9,12 @@ import java.nio.file.Path;
 /**
  * Shared config of the mod, stored as TOML through NightConfig.
  *
- * <p>NightConfig is declared as a maven dependency and shipped inside the mod jar (a nested jar on
- * Fabric, JarJar on NeoForge), so both loaders read and write the same file:
+ * <p>Fabric nests the exact NightConfig 3.8.0 jars from {@code libs/}; NeoForge provides its own
+ * compatible runtime. Both loaders read and write the same file:
  * {@code config/iceandfirecommunitydelight-common.toml}.</p>
  */
 public final class CommonConfig {
     private static final String FILE_NAME = "iceandfirecommunitydelight-common.toml";
-
-    public static boolean giveBookOnStartup = true;
 
     public static boolean enableExplosionsWhenEatingSpecialPie = true;
     public static double chanceExplosionsWhenEatingSpecialPie = 0.2D;
@@ -37,8 +35,6 @@ public final class CommonConfig {
         Path file = Platform.getConfigFolder().resolve(FILE_NAME);
         try (CommentedFileConfig config = CommentedFileConfig.builder(file).preserveInsertionOrder().build()) {
             config.load();
-
-            giveBookOnStartup = bool(config, "general.give_book_on_startup", giveBookOnStartup);
 
             enableExplosionsWhenEatingSpecialPie = bool(config, "special_pie.enable_explosions_when_eat_special_pie",
                     enableExplosionsWhenEatingSpecialPie);
@@ -73,10 +69,6 @@ public final class CommonConfig {
 
     /** Writes every option back so the file always contains the complete, documented option list. */
     private static void writeBack(CommentedConfig config) {
-        config.setComment("general", "General settings.");
-        config.set("general.give_book_on_startup", giveBookOnStartup);
-        config.setComment("general.give_book_on_startup", "Give the cookbook on the first join. Default: true");
-
         config.setComment("special_pie", "Eating a placed Dragon Special Pie.");
         config.set("special_pie.enable_explosions_when_eat_special_pie", enableExplosionsWhenEatingSpecialPie);
         config.setComment("special_pie.enable_explosions_when_eat_special_pie",

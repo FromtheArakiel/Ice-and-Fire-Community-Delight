@@ -22,8 +22,8 @@ public final class Trades {
 
     public static List<VillagerTrades.ItemListing> wanderingTrades() {
         return List.of(
-                new Listing(new ItemStack(Items.EMERALD, 6), new ItemStack(ItemRegistry.CHIPS_FROM_SHINY_SCALES.get(), 5), 15, 5, 0.05F),
-                new Listing(new ItemStack(Items.EMERALD, 13), new ItemStack(ItemRegistry.FRESH_SOUP_FROM_SEA_SERPENT.get()), 3, 5, 0.8F));
+                new Listing(new ItemStack(Items.EMERALD, 6), new ItemStack(ItemRegistry.SHINY_CHIPS.get(), 5), 15, 5, 0.05F),
+                new Listing(new ItemStack(Items.EMERALD, 13), new ItemStack(ItemRegistry.SEA_SERPENT_FRESH_SOUP.get()), 3, 5, 0.8F));
     }
 
     public static List<VillagerTrades.ItemListing> fishermanTrades() {

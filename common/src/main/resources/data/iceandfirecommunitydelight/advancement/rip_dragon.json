@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "iceandfirecommunitydelight:dragon_omelet"
+    },
+    "title": {
+      "translate": "advancements.rip_dragon.title"
+    },
+    "description": {
+      "translate": "advancements.rip_dragon.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "rip_dragon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "iceandfirecommunitydelight:dragon_omelet"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iceandfirecommunitydelight:root"
+}

@@ -3,16 +3,16 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "iceandfirecommunitydelight:lightning_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_lightning_flesh"
     },
     {
-      "item": "iceandfirecommunitydelight:lightning_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_lightning_flesh"
     },
     {
       "item": "minecraft:gold_nugget"
     },
     {
-      "item": "iceandfirecommunitydelight:lightning_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_lightning_flesh"
     },
     {
       "tag": "c:eggs"
@@ -31,7 +31,7 @@
     }
   ],
   "result": {
-    "count": 1,
-    "id": "iceandfirecommunitydelight:electric_pie"
+    "id": "iceandfirecommunitydelight:electric_pie",
+    "count": 1
   }
 }

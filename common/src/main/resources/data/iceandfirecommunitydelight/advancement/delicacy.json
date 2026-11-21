@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "iceandfirecommunitydelight:fire_heart_with_potatoes_in_mushroom_sauce"
+    },
+    "title": {
+      "translate": "advancements.delicacy.title"
+    },
+    "description": {
+      "translate": "advancements.delicacy.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "delicacy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#iceandfirecommunitydelight:hearts_with_potatoes_in_mushroom_sauce",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "iceandfirecommunitydelight:root"
+}

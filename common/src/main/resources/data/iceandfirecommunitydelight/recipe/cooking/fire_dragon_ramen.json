@@ -13,10 +13,10 @@
       "item": "farmersdelight:raw_pasta"
     },
     {
-      "item": "iceandfirecommunitydelight:spices_from_witherbone"
+      "item": "iceandfirecommunitydelight:witherbone_spices"
     },
     {
-      "item": "iceandfirecommunitydelight:fire_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_fire_flesh"
     }
   ],
   "recipe_book_tab": "meals",

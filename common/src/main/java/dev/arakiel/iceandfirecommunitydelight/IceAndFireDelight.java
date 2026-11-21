@@ -24,11 +24,9 @@ public final class IceAndFireDelight {
     public static void init() {
         CommonConfig.load();
         KnifeTiers.init();
-        MobEffectRegistry.register();
         LootFunctions.register();
         BlockRegistry.register();
         ItemRegistry.register();
         CreativeTabs.register();
-        CommonEvents.register();
     }
 }

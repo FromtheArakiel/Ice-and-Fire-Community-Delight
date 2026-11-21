@@ -2,7 +2,7 @@
   "display": {
     "background": "iceandfire:textures/block/serpentscale_red.png",
     "icon": {
-      "id": "iceandfirecommunitydelight:fresh_soup_from_sea_serpent"
+      "id": "iceandfirecommunitydelight:sea_serpent_fresh_soup"
     },
     "title": {
       "translate": "advancements.root.title"

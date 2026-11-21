@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 80,
+  "experience": 0.5,
+  "ingredient": {
+    "item": "iceandfire:shiny_scales"
+  },
+  "result": {
+    "id": "iceandfirecommunitydelight:shiny_chips",
+    "count": 1
+  }
+}

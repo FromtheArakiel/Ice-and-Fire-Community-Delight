@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "iceandfire:fire_dragon_flesh"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "iceandfirecommunitydelight:minced_fire_flesh",
+        "count": 2
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knives"
+  }
+}

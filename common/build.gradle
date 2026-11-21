@@ -17,23 +17,25 @@ dependencies {
     // Do NOT use other classes from Fabric Loader.
     modImplementation "net.fabricmc:fabric-loader:$rootProject.fabric_loader_version"
 
-    // Architectury API. This is optional, and you can comment it out if you don't need it.
-    modImplementation "dev.architectury:architectury:$rootProject.architectury_api_version"
+    // Architectury API is an external runtime dependency. Use the matching local artifact so the
+    // common sources compile against the expected version without bundling it.
+    modCompileOnly files(rootProject.file('libs/architectury-13.0.11-fabric.jar'))
 
     // The content mods this addon is built on. They are local jars, so the build never needs to
     // reach a remote repository for them. Compile only: the platform projects bundle nothing.
     modCompileOnly files(rootProject.file('libs/IceAndFireCE-2.0-beta.15-1.21.1-fabric.jar'))
     modCompileOnly files(rootProject.file('libs/FarmersDelight-1.21.1-3.3.6+refabricated.jar'))
-    modCompileOnly files(rootProject.file('libs/Patchouli-1.21.1-93-FABRIC.jar'))
+    modCompileOnly files(rootProject.file('libs/iafel-fabric-1.21.1-1.0.1.jar'))
 
     // JEI is an integration, not a dependency: only the Fabric jar is needed to compile
     // JeiIntegration, the plugin is discovered by JEI itself and nothing is shipped.
     modCompileOnly files(rootProject.file('libs/jei-1.21.1-fabric-19.56.0.439.jar'))
 
-    // NightConfig (TOML) - the config library used by ModConfig.
-    // Both platform projects nest it into the jar, so it is compile only here.
-    compileOnly "com.electronwill.night-config:core:$rootProject.nightconfig_version"
-    compileOnly "com.electronwill.night-config:toml:$rootProject.nightconfig_version"
+    // NightConfig (TOML) 3.8.0 is vendored in libs/ and nested into the Fabric jar.
+    compileOnly files(
+            rootProject.file('libs/core-3.8.0.jar'),
+            rootProject.file('libs/toml-3.8.0.jar')
+    )
 
     // Transitive dependencies of Ice and Fire Community Edition (the Uranus animation library and
     // the Jupiter config library). Compile only: the game gets them together with Ice and Fire.

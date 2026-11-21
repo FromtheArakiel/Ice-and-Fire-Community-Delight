@@ -25,10 +25,10 @@
     "architectury": ">=13.0.11",
     "fabric-api": "*",
     "farmersdelight": "*",
-    "iceandfire": "*"
+    "iceandfire": "*",
+    "iafel": ">=1.0.1"
   },
   "recommends": {
-    "patchouli": "*",
     "jei": "*"
   }
 }

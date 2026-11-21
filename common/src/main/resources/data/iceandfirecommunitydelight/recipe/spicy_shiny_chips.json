@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "iceandfirecommunitydelight:shiny_chips"
+    },
+    {
+      "item": "iceandfirecommunitydelight:witherbone_spices"
+    }
+  ],
+  "result": {
+    "id": "iceandfirecommunitydelight:spicy_shiny_chips",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "iceandfirecommunitydelight:fiery_hot_pie"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "iceandfirecommunitydelight:fiery_hot_pie_slice",
+        "count": 4
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knives"
+  }
+}

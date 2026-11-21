@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "item": "iceandfirecommunitydelight:dragon_bone_flour"
+    },
+    {
+      "item": "iceandfirecommunitydelight:dragon_bone_flour"
+    },
+    {
+      "item": "iceandfirecommunitydelight:dragon_bone_flour"
+    }
+  ],
+  "result": {
+    "id": "iceandfirecommunitydelight:dragon_bone_dough",
+    "count": 2
+  }
+}

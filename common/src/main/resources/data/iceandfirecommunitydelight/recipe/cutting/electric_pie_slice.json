@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "iceandfirecommunitydelight:electric_pie"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "iceandfirecommunitydelight:electric_pie_slice",
+        "count": 4
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knives"
+  }
+}

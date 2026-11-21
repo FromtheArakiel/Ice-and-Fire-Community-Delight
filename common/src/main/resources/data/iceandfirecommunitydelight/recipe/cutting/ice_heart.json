@@ -8,12 +8,12 @@
   "result": [
     {
       "item": {
-        "count": 2,
-        "id": "iceandfire:ice_dragon_flesh"
+        "id": "iceandfire:ice_dragon_flesh",
+        "count": 2
       }
     }
   ],
   "tool": {
-    "tag": "farmersdelight:tools/knives"
+    "tag": "c:tools/knives"
   }
 }

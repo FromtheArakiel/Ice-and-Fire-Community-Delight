@@ -7,95 +7,96 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 
-/** The single creative tab, keeping the id and title of the 1.20.1 mod. */
+import java.util.Arrays;
+
+/** The single creative tab, in the same order as the 0.2.6 registry. */
 public final class CreativeTabs {
     public static final DeferredRegister<CreativeModeTab> TABS =
             DeferredRegister.create(IceAndFireDelight.MOD_ID, Registries.CREATIVE_MODE_TAB);
 
     public static final RegistrySupplier<CreativeModeTab> ICE_AND_FIRE_DELIGHT_CREATIVE_TAB =
-            TABS.register(IceAndFireDelight.id("creative_tab"), () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
-                    .title(Component.translatable("item_group.iceandfirecommunitydelight.iceandfirecommunitydelight_creative_tab"))
-                    .icon(() -> new ItemStack(ItemRegistry.FRESH_SOUP_FROM_SEA_SERPENT.get()))
+            TABS.register(IceAndFireDelight.id("creative_tab"), () -> CreativeModeTab.builder(
+                            CreativeModeTab.Row.TOP, 0)
+                    .title(Component.translatable("itemGroup.iceandfirecommunitydelight"))
+                    .icon(() -> new ItemStack(ItemRegistry.SEA_SERPENT_FRESH_SOUP.get()))
                     .displayItems((parameters, output) -> {
-                        output.accept(ItemRegistry.ECTOPLASM_JELLY.get());
-                        output.accept(ItemRegistry.FRIED_DRAGON_EGG.get());
-                        output.accept(ItemRegistry.MYRMEX_RESIN_COOKIE_JUNGLE.get());
-                        output.accept(ItemRegistry.MYRMEX_RESIN_COOKIE_DESERT.get());
-                        output.accept(ItemRegistry.MYRMEX_JUNGLE_RESIN_JELLY.get());
-                        output.accept(ItemRegistry.MYRMEX_DESERT_RESIN_JELLY.get());
-                        output.accept(ItemRegistry.CHIPS_FROM_SHINY_SCALES.get());
-                        output.accept(ItemRegistry.SPICY_CHIPS_FROM_SHINY_SCALES.get());
-                        output.accept(ItemRegistry.SEA_SERPENT_MEAT.get());
-                        output.accept(ItemRegistry.COOKED_SEA_SERPENT_MEAT.get());
-                        output.accept(ItemRegistry.TROLL_MEAT.get());
-                        output.accept(ItemRegistry.COOKED_TROLL_MEAT.get());
-                        output.accept(ItemRegistry.CYCLOPS_MEAT.get());
-                        output.accept(ItemRegistry.CYCLOPS_STEAK.get());
-                        output.accept(ItemRegistry.HYDRA_MEAT.get());
-                        output.accept(ItemRegistry.COOKED_HYDRA_MEAT.get());
-                        output.accept(ItemRegistry.FRESH_SOUP_FROM_SEA_SERPENT.get());
-                        output.accept(ItemRegistry.HONEY_GLAZED_TROLL_MEAT.get());
-                        output.accept(ItemRegistry.FIRE_DRAGON_RAMEN.get());
-                        output.accept(ItemRegistry.EYE_CHOWDER.get());
-                        output.accept(ItemRegistry.HYDRA_VENOM_SOUP.get());
-                        output.accept(ItemRegistry.HONEY_GLAZED_CYCLOPS_EYE.get());
-                        output.accept(ItemRegistry.FIRE_DRAGON_TACO.get());
-                        output.accept(ItemRegistry.COOL_SANDWICH.get());
-                        output.accept(ItemRegistry.LIGHTNING_DRAGON_HOTDOG.get());
-                        output.accept(ItemRegistry.TROLL_INTESTINES.get());
-                        output.accept(ItemRegistry.FIRE_MINCED_MEAT.get());
-                        output.accept(ItemRegistry.RAW_FIRE_SAUSAGE.get());
-                        output.accept(ItemRegistry.FIRE_SAUSAGE.get());
-                        output.accept(ItemRegistry.ICE_MINCED_MEAT.get());
-                        output.accept(ItemRegistry.RAW_ICE_SAUSAGE.get());
-                        output.accept(ItemRegistry.ICE_SAUSAGE.get());
-                        output.accept(ItemRegistry.LIGHTNING_MINCED_MEAT.get());
-                        output.accept(ItemRegistry.RAW_LIGHTNING_SAUSAGE.get());
-                        output.accept(ItemRegistry.LIGHTNING_SAUSAGE.get());
-                        output.accept(ItemRegistry.RAW_DRAGON_SPECIAL_SAUSAGE.get());
-                        output.accept(ItemRegistry.DRAGON_SPECIAL_SAUSAGE.get());
-                        output.accept(ItemRegistry.FIRE_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE.get());
-                        output.accept(ItemRegistry.ICE_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE.get());
-                        output.accept(ItemRegistry.LIGHTNING_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE.get());
-                        output.accept(ItemRegistry.EMPTY_MEASURING_CYLINDER.get());
-                        output.accept(ItemRegistry.FIRE_LILY_EXTRACT.get());
-                        output.accept(ItemRegistry.FROST_LILY_EXTRACT.get());
-                        output.accept(ItemRegistry.LIGHTNING_LILY_EXTRACT.get());
-                        output.accept(ItemRegistry.EMPTY_GLASS.get());
-                        output.accept(ItemRegistry.FIERY_HOT_COCKTAIL.get());
-                        output.accept(ItemRegistry.FROST_COCKTAIL.get());
-                        output.accept(ItemRegistry.ELECTRIC_COCKTAIL.get());
-                        output.accept(ItemRegistry.SPECIAL_COCKTAIL.get());
-                        output.accept(ItemRegistry.DRAGON_PIE_CRUST.get());
-                        output.accept(BlockRegistry.FIERY_HOT_PIE.get().asItem());
-                        output.accept(ItemRegistry.FIERY_HOT_PIE_SLICE.get());
-                        output.accept(BlockRegistry.FROST_PIE.get().asItem());
-                        output.accept(ItemRegistry.FROST_PIE_SLICE.get());
-                        output.accept(BlockRegistry.ELECTRIC_PIE.get().asItem());
-                        output.accept(ItemRegistry.ELECTRIC_PIE_SLICE.get());
-                        output.accept(BlockRegistry.DRAGON_SPECIAL_PIE.get().asItem());
-                        output.accept(ItemRegistry.DRAGON_SPECIAL_PIE_SLICE.get());
-                        output.accept(ItemRegistry.SPICES_FROM_WITHERBONE.get());
-                        output.accept(ItemRegistry.SPICES.get());
-                        output.accept(ItemRegistry.FLOUR_FROM_DRAGON_BONES.get());
-                        output.accept(ItemRegistry.DOUGH_FROM_DRAGON_BONES.get());
-                        output.accept(ItemRegistry.DRAGON_BONE_BUN.get());
-                        output.accept(ItemRegistry.MINI_PIZZA.get());
-                        output.accept(ItemRegistry.MINI_PIZZA_BLANK.get());
-                        output.accept(ItemRegistry.RAW_MINI_PIZZA_BLANK.get());
-                        output.accept(ItemRegistry.SEA_SERPENT_SLICE.get());
-                        output.accept(ItemRegistry.SEA_SERPENT_ROLL.get());
-                        output.accept(ItemRegistry.COOKED_SEA_SERPENT_SLICE.get());
-                        output.accept(ItemRegistry.SILVER_KNIFE.get());
-                        output.accept(ItemRegistry.HYDRA_FANG_KNIFE.get());
-                        output.accept(ItemRegistry.SEA_SERPENT_FANG_KNIFE.get());
-                        output.accept(ItemRegistry.DRAGONSTEEL_FIRE_KNIFE.get());
-                        output.accept(ItemRegistry.DRAGONSTEEL_ICE_KNIFE.get());
-                        output.accept(ItemRegistry.DRAGONSTEEL_LIGHTNING_KNIFE.get());
-                        output.accept(ItemRegistry.DRAGONBONE_KNIFE.get());
-                        output.accept(ItemRegistry.PHANTOM_KNIFE.get());
-                        output.accept(BlockRegistry.BLACK_DRAGON_CUTTING_BOARD.get().asItem());
-                        output.accept(BlockRegistry.SHINY_SCALES_BLOCK.get().asItem());
+                        var entries = Arrays.asList(
+                                ItemRegistry.ECTOPLASM_JELLY,
+                                ItemRegistry.DRAGON_OMELET,
+                                ItemRegistry.DRAGON_OMELET_SLICE,
+                                ItemRegistry.MYRMEX_JUNGLE_RESIN_COOKIE,
+                                ItemRegistry.MYRMEX_DESERT_RESIN_COOKIE,
+                                ItemRegistry.MYRMEX_JUNGLE_RESIN_JELLY,
+                                ItemRegistry.MYRMEX_DESERT_RESIN_JELLY,
+                                ItemRegistry.SHINY_CHIPS,
+                                ItemRegistry.SPICY_SHINY_CHIPS,
+                                ItemRegistry.SEA_SERPENT_MEAT,
+                                ItemRegistry.COOKED_SEA_SERPENT_MEAT,
+                                ItemRegistry.TROLL_MEAT,
+                                ItemRegistry.COOKED_TROLL_MEAT,
+                                ItemRegistry.CYCLOPS_MEAT,
+                                ItemRegistry.CYCLOPS_STEAK,
+                                ItemRegistry.HYDRA_MEAT,
+                                ItemRegistry.COOKED_HYDRA_MEAT,
+                                ItemRegistry.SEA_SERPENT_FRESH_SOUP,
+                                ItemRegistry.HONEY_GLAZED_TROLL_MEAT,
+                                ItemRegistry.FIRE_DRAGON_RAMEN,
+                                ItemRegistry.EYE_CHOWDER,
+                                ItemRegistry.HYDRA_VENOM_SOUP,
+                                ItemRegistry.HONEY_GLAZED_CYCLOPS_EYE,
+                                ItemRegistry.FIRE_DRAGON_TACO,
+                                ItemRegistry.COOL_SANDWICH,
+                                ItemRegistry.LIGHTNING_DRAGON_HOTDOG,
+                                ItemRegistry.TROLL_INTESTINES,
+                                ItemRegistry.MINCED_FIRE_FLESH,
+                                ItemRegistry.RAW_FIRE_SAUSAGE,
+                                ItemRegistry.FIRE_SAUSAGE,
+                                ItemRegistry.MINCED_ICE_FLESH,
+                                ItemRegistry.RAW_ICE_SAUSAGE,
+                                ItemRegistry.ICE_SAUSAGE,
+                                ItemRegistry.MINCED_LIGHTNING_FLESH,
+                                ItemRegistry.RAW_LIGHTNING_SAUSAGE,
+                                ItemRegistry.LIGHTNING_SAUSAGE,
+                                ItemRegistry.RAW_DRAGON_SPECIAL_SAUSAGE,
+                                ItemRegistry.DRAGON_SPECIAL_SAUSAGE,
+                                ItemRegistry.FIRE_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE,
+                                ItemRegistry.ICE_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE,
+                                ItemRegistry.LIGHTNING_HEART_WITH_POTATOES_IN_MUSHROOM_SAUCE,
+                                ItemRegistry.EMPTY_TUBE,
+                                ItemRegistry.FIRE_LILY_EXTRACT,
+                                ItemRegistry.FROST_LILY_EXTRACT,
+                                ItemRegistry.LIGHTNING_LILY_EXTRACT,
+                                ItemRegistry.EMPTY_GLASS,
+                                ItemRegistry.FIERY_HOT_COCKTAIL,
+                                ItemRegistry.FROST_COCKTAIL,
+                                ItemRegistry.ELECTRIC_COCKTAIL,
+                                ItemRegistry.SPECIAL_COCKTAIL,
+                                ItemRegistry.DRAGON_PIE_CRUST,
+                                ItemRegistry.FIERY_HOT_PIE,
+                                ItemRegistry.FIERY_HOT_PIE_SLICE,
+                                ItemRegistry.FROST_PIE,
+                                ItemRegistry.FROST_PIE_SLICE,
+                                ItemRegistry.ELECTRIC_PIE,
+                                ItemRegistry.ELECTRIC_PIE_SLICE,
+                                ItemRegistry.DRAGON_SPECIAL_PIE,
+                                ItemRegistry.DRAGON_SPECIAL_PIE_SLICE,
+                                ItemRegistry.WITHERBONE_SPICES,
+                                ItemRegistry.DRAGON_BONE_FLOUR,
+                                ItemRegistry.DRAGON_BONE_DOUGH,
+                                ItemRegistry.DRAGON_BONE_BUN,
+                                ItemRegistry.SEA_SERPENT_SLICE,
+                                ItemRegistry.SEA_SERPENT_ROLL,
+                                ItemRegistry.COOKED_SEA_SERPENT_SLICE,
+                                ItemRegistry.SILVER_KNIFE,
+                                ItemRegistry.HYDRA_FANG_KNIFE,
+                                ItemRegistry.SEA_SERPENT_FANG_KNIFE,
+                                ItemRegistry.FIRE_DRAGONSTEEL_KNIFE,
+                                ItemRegistry.ICE_DRAGONSTEEL_KNIFE,
+                                ItemRegistry.LIGHTNING_DRAGONSTEEL_KNIFE,
+                                ItemRegistry.DRAGONBONE_KNIFE);
+                        for (RegistrySupplier<? extends net.minecraft.world.item.Item> entry : entries) {
+                            output.accept(entry.get());
+                        }
                     })
                     .build());
 

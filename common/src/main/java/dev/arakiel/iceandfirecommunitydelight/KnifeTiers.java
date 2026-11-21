@@ -43,10 +43,6 @@ public final class KnifeTiers {
     public static final Tier DRAGONBONE = new SimpleTier(1660, 4.0F, 2.0F, 2, BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
             () -> IceAndFireCompat.itemIngredient("iceandfire:dragonbone"));
 
-    /** Mirrors Ice and Fire's ghost sword tool material. */
-    public static final Tier PHANTASMAL = new SimpleTier(3000, 10.0F, 5.0F, 25, BlockTags.INCORRECT_FOR_WOODEN_TOOL,
-            () -> IceAndFireCompat.itemIngredient("iceandfire:ghost_ingot"));
-
     private KnifeTiers() {
     }
 

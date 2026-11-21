@@ -48,9 +48,9 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.iceandfirecommunitydelight]]
-modId = "patchouli"
-type = "optional"
-versionRange = "[1.0,)"
+modId = "iafel"
+type = "required"
+versionRange = "[1.0.1,)"
 ordering = "AFTER"
 side = "BOTH"
 

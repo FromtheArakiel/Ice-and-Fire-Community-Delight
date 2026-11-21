@@ -1,63 +1,63 @@
 {
   "variants": {
-    "facing=north,bites=0": {
+    "bites=0,facing=east": {
+      "model": "iceandfirecommunitydelight:block/electric_pie",
+      "y": 90
+    },
+    "bites=0,facing=north": {
       "model": "iceandfirecommunitydelight:block/electric_pie"
     },
-    "facing=north,bites=1": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_1"
-    },
-    "facing=north,bites=2": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_2"
-    },
-    "facing=north,bites=3": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_3"
-    },
-    "facing=east,bites=0": {
-      "model": "iceandfirecommunitydelight:block/electric_pie",
-      "y": 90
-    },
-    "facing=east,bites=1": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_1",
-      "y": 90
-    },
-    "facing=east,bites=2": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_2",
-      "y": 90
-    },
-    "facing=east,bites=3": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_3",
-      "y": 90
-    },
-    "facing=south,bites=0": {
+    "bites=0,facing=south": {
       "model": "iceandfirecommunitydelight:block/electric_pie",
       "y": 180
     },
-    "facing=south,bites=1": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_1",
-      "y": 180
-    },
-    "facing=south,bites=2": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_2",
-      "y": 180
-    },
-    "facing=south,bites=3": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_3",
-      "y": 180
-    },
-    "facing=west,bites=0": {
+    "bites=0,facing=west": {
       "model": "iceandfirecommunitydelight:block/electric_pie",
       "y": 270
     },
-    "facing=west,bites=1": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_1",
+    "bites=1,facing=east": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice1",
+      "y": 90
+    },
+    "bites=1,facing=north": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice1"
+    },
+    "bites=1,facing=south": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice1",
+      "y": 180
+    },
+    "bites=1,facing=west": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice1",
       "y": 270
     },
-    "facing=west,bites=2": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_2",
+    "bites=2,facing=east": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice2",
+      "y": 90
+    },
+    "bites=2,facing=north": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice2"
+    },
+    "bites=2,facing=south": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice2",
+      "y": 180
+    },
+    "bites=2,facing=west": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice2",
       "y": 270
     },
-    "facing=west,bites=3": {
-      "model": "iceandfirecommunitydelight:block/electric_pie_bites_3",
+    "bites=3,facing=east": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice3",
+      "y": 90
+    },
+    "bites=3,facing=north": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice3"
+    },
+    "bites=3,facing=south": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice3",
+      "y": 180
+    },
+    "bites=3,facing=west": {
+      "model": "iceandfirecommunitydelight:block/electric_pie_slice3",
       "y": 270
     }
   }

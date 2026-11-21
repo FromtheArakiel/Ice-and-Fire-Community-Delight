@@ -6,16 +6,16 @@
       "item": "farmersdelight:onion"
     },
     {
-      "item": "farmersdelight:cabbage"
+      "tag": "c:crops/cabbage"
     },
     {
-      "item": "iceandfirecommunitydelight:spices_from_witherbone"
+      "item": "iceandfirecommunitydelight:witherbone_spices"
     },
     {
       "item": "iceandfirecommunitydelight:fire_lily_extract"
     },
     {
-      "item": "iceandfirecommunitydelight:fire_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_fire_flesh"
     },
     {
       "item": "iceandfirecommunitydelight:dragon_bone_bun"

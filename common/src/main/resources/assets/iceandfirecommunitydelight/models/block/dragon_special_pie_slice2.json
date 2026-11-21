@@ -1,0 +1,9 @@
+{
+  "parent": "farmersdelight:block/template_pie_slice2",
+  "textures": {
+    "side": "iceandfirecommunitydelight:block/dragon_pie_side",
+    "top": "iceandfirecommunitydelight:block/dragon_special_pie_top",
+    "bottom": "iceandfirecommunitydelight:block/dragon_pie_bottom",
+    "inner": "iceandfirecommunitydelight:block/dragon_special_pie_inner"
+  }
+}

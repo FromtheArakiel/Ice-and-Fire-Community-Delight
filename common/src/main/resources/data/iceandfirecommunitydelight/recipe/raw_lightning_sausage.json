@@ -6,20 +6,20 @@
       "item": "iceandfirecommunitydelight:troll_intestines"
     },
     {
-      "item": "iceandfirecommunitydelight:lightning_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_lightning_flesh"
     },
     {
-      "item": "iceandfirecommunitydelight:lightning_minced_meat"
+      "item": "iceandfirecommunitydelight:minced_lightning_flesh"
     },
     {
       "item": "iceandfire:lightning_dragon_blood"
     },
     {
-      "item": "iceandfirecommunitydelight:spices_from_witherbone"
+      "item": "iceandfirecommunitydelight:witherbone_spices"
     }
   ],
   "result": {
-    "count": 2,
-    "id": "iceandfirecommunitydelight:raw_lightning_sausage"
+    "id": "iceandfirecommunitydelight:raw_lightning_sausage",
+    "count": 2
   }
 }

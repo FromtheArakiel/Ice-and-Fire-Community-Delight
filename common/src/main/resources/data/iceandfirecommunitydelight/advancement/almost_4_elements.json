@@ -16,7 +16,14 @@
   },
   "criteria": {
     "almost_4_elements": {
-      "trigger": "minecraft:impossible"
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "iceandfirecommunitydelight:special_cocktail"
+          ]
+        }
+      }
     }
   },
   "parent": "iceandfirecommunitydelight:root"
