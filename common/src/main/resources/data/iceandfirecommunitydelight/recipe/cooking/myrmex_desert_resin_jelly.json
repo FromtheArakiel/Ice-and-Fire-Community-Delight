@@ -4,10 +4,10 @@
   "experience": 1.0,
   "ingredients": [
     {
-      "item": "iceandfire:myrmex_desert_resin"
+      "item": "minecraft:honeycomb"
     },
     {
-      "item": "iceandfire:myrmex_desert_resin"
+      "item": "minecraft:honeycomb"
     },
     {
       "item": "minecraft:sugar"

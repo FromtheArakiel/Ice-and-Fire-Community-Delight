@@ -52,9 +52,10 @@
           "condition": "minecraft:killed_by_player"
         },
         {
-          "condition": "minecraft:random_chance_with_looting",
+          "condition": "iceandfirecommunitydelight:random_chance_with_looting",
           "chance": 0.7,
-          "looting_multiplier": 0.1
+          "looting_multiplier": 0.1,
+          "enchantment": "minecraft:looting"
         }
       ],
       "rolls": 1,

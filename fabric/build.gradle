@@ -38,6 +38,11 @@ dependencies {
 
     // Local content mods, matching the 1.21.1 Fabric builds.
     modImplementation files(rootProject.file('libs/IceAndFireCE-2.0-beta.15-1.21.1-fabric.jar'))
+    modImplementation files(rootProject.file('libs/integration-fabric-0.2.jar'))
+    modImplementation files(
+            rootProject.file('libs/jupiter-2.3.7-1.21.1-fabric.jar'),
+            rootProject.file('libs/uranus-2.4.1-bugfix-1.21.1-fabric.jar')
+    )
     modImplementation files(rootProject.file('libs/FarmersDelight-1.21.1-3.3.6+refabricated.jar'))
     modImplementation files(rootProject.file('libs/iafel-fabric-1.21.1-1.0.1.jar'))
 

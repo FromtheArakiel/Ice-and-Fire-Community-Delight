@@ -25,6 +25,7 @@ public final class IceAndFireDelight {
         CommonConfig.load();
         KnifeTiers.init();
         LootFunctions.register();
+        LootConditions.register();
         BlockRegistry.register();
         ItemRegistry.register();
         CreativeTabs.register();

@@ -39,6 +39,6 @@ dependencies {
 
     // Transitive dependencies of Ice and Fire Community Edition (the Uranus animation library and
     // the Jupiter config library). Compile only: the game gets them together with Ice and Fire.
-    compileOnly "curse.maven:uranus-1010827:8682870"
+    compileOnly "curse.maven:uranus-1010827:8587525"
     compileOnly "curse.maven:jupiter-1072905:7738312"
 }
